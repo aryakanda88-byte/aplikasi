@@ -1,0 +1,6 @@
+{
+  "name": "UJIAN",
+  "description": "Aplikasi portal ujian resmi siswa MTsN 2 Kediri (https://ujian.mtsn2kediri.web.id/siswa_login.php).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
